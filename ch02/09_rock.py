@@ -18,4 +18,4 @@ elif (나 =="가위" and 컴 =="보") or\
         결과 = "vic"
 else:
      결과 = "loose"
-print(결과)
+print(f"사용자 {나}, 컴퓨터 {컴} -> {결과}")
