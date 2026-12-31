@@ -5,7 +5,7 @@ price = [0, 7000, 9000, 12000, 6000]
 while age == "":
     age =  input("나이를 입력해 주세요: ").strip()
     if not age.isdigit():
-        print(f"{age}!를 입력하셨습니다. 나이를 숫자로 입력해주세요")
+        print(f"{age}!를 입력하셨습니다. 나이를 숫자나 정수로 입력해주세요")
         age =""
         continue
     else:
