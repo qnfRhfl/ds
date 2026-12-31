@@ -5,11 +5,15 @@ price = [0, 7000, 9000, 12000, 6000]
 while age == "":
     age =  input("나이를 입력해 주세요: ").strip()
     if not age.isdigit():
-        print(f"{age}!를 입력하셨습니다. 나이를 입력해주세요")
+        print(f"{age}!를 입력하셨습니다. 나이를 숫자로 입력해주세요")
         age =""
         continue
     else:
         age = int(age)
+        if age > 120:
+            print("저희 극장 입장연령 초과 이십니다.")
+            age = ""
+            continue
 
 while time == "":
     time = input("상영시간을 입력해 주세요: ").strip()
